@@ -1,0 +1,21 @@
+name: Problem
+description: Something does not work
+labels: [bug]
+body:
+  - type: markdown
+    attributes: { value: "Please do not post your AI key or private questions." }
+  - type: input
+    id: versions
+    attributes: { label: Versions, description: "Band app (Settings on the band), phone app, and the band's firmware", placeholder: "1.6, 1.6, R390XXU0AZA3 with fit3-toolkit" }
+    validations: { required: true }
+  - type: input
+    id: phone
+    attributes: { label: Phone and Android version }
+    validations: { required: true }
+  - type: textarea
+    id: what
+    attributes: { label: What you did and what happened }
+    validations: { required: true }
+  - type: textarea
+    id: line
+    attributes: { label: "What the band showed, and the line under \"From your band\" in the phone app" }

@@ -1,0 +1,7 @@
+Ask AI for Galaxy Fit3
+Copyright 2026 z4hida1i. Licensed under the Apache License, Version 2.0 (see LICENSE). Not affiliated with Samsung, Google or OpenRouter. Contains no Samsung firmware.
+- band/ui.h, tools/f3x.py: from fit3-toolkit, https://github.com/yksen/fit3-toolkit (Apache-2.0).
+- The notification-reply route (band/link.h) and the form of the phone's link notification follow Fit3-Workbench, https://github.com/gustavollps/Fit3-Workbench (Apache-2.0).
+- band/net.h was learned from the letters in "UJI Pen Characters (Version 2)", D. Llorens, F. Prat, A. Marzal, J. M. Vilar, M. J. Castro, J. C. Amengual and others, UCI Machine Learning Repository (CC BY 4.0). The data itself is not included.
+- tools/dict/en_wordlist.combined and the dictionary made from it (phone/assets/d.bin): Android Open Source Project, LatinIME (Apache-2.0, see tools/dict/NOTICE).
+- tools/crashlog/crash.c: the place of the crash text is from fit3-modcore, https://github.com/Prime-Tec/fit3-modcore (Apache-2.0).
